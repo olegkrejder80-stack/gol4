@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ГОЛ 4 — TEXAS DOWNTOWN</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #070a10; font-family: Arial, sans-serif; touch-action: none;
+    }
+    canvas { display: block; width: 100vw; height: 100vh; }
+
+    #gameOverScreen {
+      display: none; position: fixed; inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      color: #ffffff; z-index: 20;
+      flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; gap: 22px;
+    }
+    #gameOverTitle {
+      font-size: clamp(32px, 7vw, 68px);
+      font-weight: 700; letter-spacing: 3px; color: #f2f5f8;
+    }
+    #restartBtn {
+      background: #1a202c; color: #fff; border: 1px solid #4a5568;
+      padding: 12px 26px; font-size: 16px; border-radius: 6px; cursor: pointer;
+    }
+    #restartBtn:hover { background: #2d3748; }
+
+    .touch-controls {
+      position: fixed; bottom: 16px; left: 16px; right: 16px;
+      display: none; justify-content: space-between; align-items: flex-end;
+      z-index: 15; pointer-events: none;
+    }
+    @media (hover: none) and (pointer: coarse)
